@@ -57,6 +57,9 @@ This page contains all the media needed for the application.
 ### img_settings_icon
 <img src="https://github.com/foivz/pop-app/assets/11699688/a66a9f2b-6ebd-436e-8753-98f37b44373c" width="100">
 
+### img_wallet_icon
+<img src="https://github.com/foivz/pop-app/assets/11699688/4b6bca05-b541-4fe5-a189-c01f42d7c21b" width="100">
+
 ### items1
 <img src="https://github.com/foivz/pop-app/assets/11699688/a24e816b-6e2a-47b5-be7b-ed5925f2b36d" width="100">
 
