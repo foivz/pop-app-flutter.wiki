@@ -8,7 +8,7 @@ Application APIs:
 {
     "client": "Thunder Client",
     "collectionName": "POP",
-    "dateExported": "2023-05-23T14:01:02.915Z",
+    "dateExported": "2023-05-26T14:16:42.680Z",
     "version": "1.1",
     "folders": [],
     "requests": [
@@ -21,8 +21,14 @@ Application APIs:
             "method": "POST",
             "sortNum": 2500,
             "created": "2023-05-23T13:02:29.141Z",
-            "modified": "2023-05-23T13:06:48.585Z",
-            "headers": [],
+            "modified": "2023-05-25T13:03:46.132Z",
+            "headers": [
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
             "params": [],
             "body": {
                 "type": "formdata",
@@ -49,7 +55,7 @@ Application APIs:
             "method": "POST",
             "sortNum": 3750,
             "created": "2023-05-23T12:44:09.149Z",
-            "modified": "2023-05-23T13:06:46.142Z",
+            "modified": "2023-05-26T09:47:18.295Z",
             "headers": [],
             "params": [],
             "body": {
@@ -70,11 +76,51 @@ Application APIs:
                     },
                     {
                         "name": "Email",
-                        "value": "test23@foi.hr"
+                        "value": "test22@foi.hr"
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "test_user1"
+                    }
+                ]
+            },
+            "tests": []
+        },
+        {
+            "_id": "2b8a4ee9-e4dc-4400-968f-a10ce6267ff7",
+            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "containerId": "",
+            "name": "Register User Copy",
+            "url": "https://cortex.foi.hr/pop/api/v1/registracija.php",
+            "method": "POST",
+            "sortNum": 4375,
+            "created": "2023-05-26T12:26:32.239Z",
+            "modified": "2023-05-26T12:26:35.941Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [
+                    {
+                        "name": "Ime",
+                        "value": "Test User"
+                    },
+                    {
+                        "name": "Prezime",
+                        "value": ""
+                    },
+                    {
+                        "name": "Lozinka",
+                        "value": "test123"
+                    },
+                    {
+                        "name": "Email",
+                        "value": "test22@foi.hr"
+                    },
+                    {
+                        "name": "KorisnickoIme",
+                        "value": "test_user1"
                     }
                 ]
             },
@@ -769,7 +815,7 @@ Application APIs:
             "method": "POST",
             "sortNum": 205000,
             "created": "2023-05-23T13:49:29.401Z",
-            "modified": "2023-05-23T13:50:01.836Z",
+            "modified": "2023-05-26T13:39:59.519Z",
             "headers": [],
             "params": [],
             "body": {
@@ -778,7 +824,7 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "cdUoNg4nBoyjIvzfp74mUVTmnAHH87m0w/x3aDlVXxxekhcxj8dDMmsi8tu2uGpQiDeEuoX1vtLyjZACs7MwsWkgrtDYowzdoHJTD1F1F6cAUd0Dk9xRYDTQaCP9vbz1gwUE+eYdYwPQphS9WDQViGvRWETz8b8KG5BQB3+9RaA="
                     },
                     {
                         "name": "KorisnickoIme",
@@ -793,6 +839,42 @@ Application APIs:
             "tests": []
         },
         {
+            "_id": "6bb7e1a4-7c84-46cb-8a9a-414364612964",
+            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "containerId": "",
+            "name": "Get One Store Id",
+            "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
+            "method": "POST",
+            "sortNum": 210000,
+            "created": "2023-05-26T13:53:54.636Z",
+            "modified": "2023-05-26T14:02:48.562Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [
+                    {
+                        "name": "Token",
+                        "value": "cdUoNg4nBoyjIvzfp74mUVTmnAHH87m0w/x3aDlVXxxekhcxj8dDMmsi8tu2uGpQiDeEuoX1vtLyjZACs7MwsWkgrtDYowzdoHJTD1F1F6cAUd0Dk9xRYDTQaCP9vbz1gwUE+eYdYwPQphS9WDQViGvRWETz8b8KG5BQB3+9RaA="
+                    },
+                    {
+                        "name": "KorisnickoIme",
+                        "value": "test_user23"
+                    },
+                    {
+                        "name": "Readall",
+                        "value": "False"
+                    },
+                    {
+                        "name": "StoreName",
+                        "value": "Test"
+                    }
+                ]
+            },
+            "tests": []
+        },
+        {
             "_id": "c8b24feb-e609-45d5-aa98-0288526ae825",
             "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
             "containerId": "",
@@ -801,7 +883,7 @@ Application APIs:
             "method": "POST",
             "sortNum": 215000,
             "created": "2023-05-23T13:50:04.670Z",
-            "modified": "2023-05-23T13:50:20.189Z",
+            "modified": "2023-05-26T13:38:34.357Z",
             "headers": [],
             "params": [],
             "body": {
@@ -819,6 +901,10 @@ Application APIs:
                     {
                         "name": "ASSIGNSTORESELF",
                         "value": "True"
+                    },
+                    {
+                        "name": "Id_Trgovine",
+                        "value": "1"
                     }
                 ]
             },
