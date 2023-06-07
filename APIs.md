@@ -2,26 +2,26 @@ Web-application: [https://cortex.foi.hr/pop/app](https://cortex.foi.hr/pop/app)
 
 Web-service: [https://cortex.foi.hr/pop/api/v1](https://cortex.foi.hr/pop/api/v1)
 
-Application APIs: 
+Thunder Client configuration for accessing APIs: 
 `thunder-collection_POP.json`
 ```
 {
     "client": "Thunder Client",
     "collectionName": "POP",
-    "dateExported": "2023-05-26T14:16:42.680Z",
+    "dateExported": "2023-06-07T18:03:42.409Z",
     "version": "1.1",
     "folders": [],
     "requests": [
         {
-            "_id": "95bdec5f-9614-47cc-a654-6b13f55eb051",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "febd16d2-212e-46b6-96ff-c2a92dcedc0c",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Login User",
             "url": "https://cortex.foi.hr/pop/api/v1/login.php",
             "method": "POST",
             "sortNum": 2500,
-            "created": "2023-05-23T13:02:29.141Z",
-            "modified": "2023-05-25T13:03:46.132Z",
+            "created": "2023-05-26T22:38:50.596Z",
+            "modified": "2023-06-07T10:20:44.766Z",
             "headers": [
                 {
                     "name": "User-Agent",
@@ -36,7 +36,7 @@ Application APIs:
                 "form": [
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "dljubas"
                     },
                     {
                         "name": "Lozinka",
@@ -47,15 +47,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "31db1cd6-e82f-4ba4-bb17-8965b23b72ff",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "4aff3454-9227-42fc-a3b6-f69a8b4fb735",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Register User",
             "url": "https://cortex.foi.hr/pop/api/v1/registracija.php",
             "method": "POST",
             "sortNum": 3750,
-            "created": "2023-05-23T12:44:09.149Z",
-            "modified": "2023-05-26T09:47:18.295Z",
+            "created": "2023-05-26T22:38:50.597Z",
+            "modified": "2023-05-27T23:10:46.936Z",
             "headers": [],
             "params": [],
             "body": {
@@ -76,26 +76,26 @@ Application APIs:
                     },
                     {
                         "name": "Email",
-                        "value": "test22@foi.hr"
+                        "value": "no@store.hr"
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user1"
+                        "value": "nostoro"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "2b8a4ee9-e4dc-4400-968f-a10ce6267ff7",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "8dfee323-1a8c-4e6a-8866-449da0971897",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
-            "name": "Register User Copy",
-            "url": "https://cortex.foi.hr/pop/api/v1/registracija.php",
+            "name": "Assign a Role to a User",
+            "url": "https://cortex.foi.hr/pop/api/v1/korisnici.php",
             "method": "POST",
             "sortNum": 4375,
-            "created": "2023-05-26T12:26:32.239Z",
-            "modified": "2023-05-26T12:26:35.941Z",
+            "created": "2023-05-27T00:28:59.999Z",
+            "modified": "2023-05-27T01:12:26.342Z",
             "headers": [],
             "params": [],
             "body": {
@@ -103,39 +103,35 @@ Application APIs:
                 "raw": "",
                 "form": [
                     {
-                        "name": "Ime",
-                        "value": "Test User"
-                    },
-                    {
-                        "name": "Prezime",
-                        "value": ""
-                    },
-                    {
-                        "name": "Lozinka",
-                        "value": "test123"
-                    },
-                    {
-                        "name": "Email",
-                        "value": "test22@foi.hr"
+                        "name": "Token",
+                        "value": "cg1ps2jFhnqaPs9spvGCNNisbX9RzjcbjQ2OL4vMq6mvoZnlCih8c6gbBwbP0Pnq/NZ1ZZo+lB4UPEBN5vKJxIC9KKo2cAZ1MCxp88GUtMRe5vnRWuXTDiZ14pT3m8dsaRdobiGUiNIRD/EOIfk1v5pF2oLZ95CK03QMiz9aROo="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user1"
+                        "value": "benten"
+                    },
+                    {
+                        "name": "SETOWNROLE",
+                        "value": "true"
+                    },
+                    {
+                        "name": "RoleId",
+                        "value": "1"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "f09687e7-a006-4d35-91cd-b33157039c14",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "66944317-aa53-4e8c-b75e-023e7a832c34",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get Products For Seller",
             "url": "https://cortex.foi.hr/pop/api/v1/proizvodi.php",
-            "method": "GET",
+            "method": "POST",
             "sortNum": 5000,
-            "created": "2023-05-23T13:06:09.345Z",
-            "modified": "2023-05-23T13:08:35.701Z",
+            "created": "2023-05-26T22:38:50.599Z",
+            "modified": "2023-06-07T09:57:36.382Z",
             "headers": [],
             "params": [],
             "body": {
@@ -148,26 +144,26 @@ Application APIs:
                     },
                     {
                         "name": "Token",
-                        "value": "FMoxpF8ei3zqEQobmQWNCAKKj8XoxgipQKgGrISSZT7gQlnq7sSeRqAcoxCeEzIsUhvywjUeP3LsT78W7IoRlguNiTo9xRYKyFJmqCdWVwsAoylFqvTuH1A07Oeaj7muXjSELe618ZQx15ik02SZLeq3vd1xHoPU4/sL/wNiMIs="
+                        "value": "M2XGZ9ud/c/QUkimMYVrbXnxfcY7cl2rebY7xvunDeib8fiBX2LQiBt3ScwxrVCmOFNFx9YpmvpnpCHMqGj42u2IMkmBX+eiygVFGwFUJm0XRodCRSgAgI3o4lkBCCB/QKPnLqbvwz7roZ0ryu61IkfvMhFzdolk1bUOgbeG0xw="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "mmatijevi_test"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "00f349ea-7a03-43f9-9e94-f9bfa0591f5d",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "a8f55d67-0016-4201-8a72-8c8b7aeb3ccb",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get Products For Buyer",
             "url": "https://cortex.foi.hr/pop/api/v1/proizvodi.php",
-            "method": "GET",
+            "method": "POST",
             "sortNum": 15000,
-            "created": "2023-05-23T13:08:48.311Z",
-            "modified": "2023-05-23T13:08:59.579Z",
+            "created": "2023-05-26T22:38:50.600Z",
+            "modified": "2023-06-07T09:56:58.666Z",
             "headers": [],
             "params": [],
             "body": {
@@ -180,26 +176,26 @@ Application APIs:
                     },
                     {
                         "name": "Token",
-                        "value": "FMoxpF8ei3zqEQobmQWNCAKKj8XoxgipQKgGrISSZT7gQlnq7sSeRqAcoxCeEzIsUhvywjUeP3LsT78W7IoRlguNiTo9xRYKyFJmqCdWVwsAoylFqvTuH1A07Oeaj7muXjSELe618ZQx15ik02SZLeq3vd1xHoPU4/sL/wNiMIs="
+                        "value": "GS5YsZ+OeqlI4C0pjrqydh2XUeofOM2PDzOBP+w4rJjCdnVlB8JY1vx+WE793WcYeOnus72hDQs2idFdiinSWMC3Kq+lUBpwjNvod+5wLpC9YUkn1RqHnlLXzuIw91t1G6ppK7dbINCPnnxw6ogBPW/MdpFsonVPs0Z9eKjzQDc="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "zstapic"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "63c7b7d3-5e83-4125-a358-d76ba4e6c1c8",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "1e82efd0-1f89-4fe3-930e-03877cf4734a",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Add New Product Without Image",
             "url": "https://cortex.foi.hr/pop/api/v1/proizvodi.php",
             "method": "POST",
             "sortNum": 25000,
-            "created": "2023-05-23T13:09:07.640Z",
-            "modified": "2023-05-23T13:15:26.695Z",
+            "created": "2023-05-26T22:38:50.601Z",
+            "modified": "2023-05-26T22:38:50.601Z",
             "headers": [],
             "params": [],
             "body": {
@@ -223,15 +219,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "edc992e7-1e03-4392-b5a2-995f9f4d028d",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "fae330a6-f644-4f98-9695-4b2eabafd6a4",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Edit Product Without Image",
             "url": "https://cortex.foi.hr/pop/api/v1/proizvodi.php",
             "method": "POST",
             "sortNum": 30000,
-            "created": "2023-05-23T13:30:27.988Z",
-            "modified": "2023-05-23T13:30:27.988Z",
+            "created": "2023-05-26T22:38:50.602Z",
+            "modified": "2023-05-26T22:38:50.602Z",
             "headers": [],
             "params": [],
             "body": {
@@ -255,15 +251,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "501fea05-4947-497d-b057-c7cdb140217b",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "91c92f94-31c9-4108-9537-b844b8ff02c6",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Delete Product",
             "url": "https://cortex.foi.hr/pop/api/v1/proizvodi.php",
             "method": "POST",
             "sortNum": 45000,
-            "created": "2023-05-23T13:30:25.798Z",
-            "modified": "2023-05-23T13:32:59.104Z",
+            "created": "2023-05-26T22:38:50.603Z",
+            "modified": "2023-05-26T22:38:50.603Z",
             "headers": [],
             "params": [],
             "body": {
@@ -287,15 +283,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "80e71b38-1706-4fc5-a00b-390692c69265",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "e8da62d1-fd06-49d5-b681-1396097fca85",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Add Package",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 55000,
-            "created": "2023-05-23T13:33:39.549Z",
-            "modified": "2023-05-23T13:38:58.196Z",
+            "created": "2023-05-26T22:38:50.605Z",
+            "modified": "2023-05-26T22:38:50.605Z",
             "headers": [],
             "params": [],
             "body": {
@@ -335,15 +331,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "f70e7dcf-90b1-428c-b42a-6d0d5b87e8aa",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "68dda61f-5703-42ed-830c-b090357931c0",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get All Packages",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 65000,
-            "created": "2023-05-23T13:36:10.467Z",
-            "modified": "2023-05-23T13:38:52.668Z",
+            "created": "2023-05-26T22:38:50.606Z",
+            "modified": "2023-06-07T09:23:29.967Z",
             "headers": [],
             "params": [],
             "body": {
@@ -352,7 +348,7 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": "/sL/wNiMIs="
+                        "value": "8lO0UPW8lHnMm27dGhrbVZR3M5abfqmqEuKRIv68ul42UiLChmevFEiMX+cMYdiFowECkNMkiJ9876v3QU3gUwE/OLn1k67gRH+31iH0gOWzhGXob1qUOPGsJ3Qk49UvwEeCv9OWmnocGkq5hpV/XRS6AuG9S3bMOprOSukg4CE="
                     },
                     {
                         "name": "GET",
@@ -360,22 +356,22 @@ Application APIs:
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "mmatijevi_test"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "5b1b26d1-d3d8-4a40-b0b5-ee83065b3e49",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "54a98143-8cad-494e-8303-e3f1d3fd31c4",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get All Packages For Buyer",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 75000,
-            "created": "2023-05-23T13:37:20.320Z",
-            "modified": "2023-05-23T13:38:49.629Z",
+            "created": "2023-05-26T22:38:50.607Z",
+            "modified": "2023-05-26T22:38:50.607Z",
             "headers": [],
             "params": [],
             "body": {
@@ -403,15 +399,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "68b78c96-f947-417f-8139-8b77b64cc028",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "58a6e58b-4adf-4840-a26d-2aaa7a6b9e2e",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Delete Package",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 85000,
-            "created": "2023-05-23T13:38:25.818Z",
-            "modified": "2023-05-23T13:39:03.776Z",
+            "created": "2023-05-26T22:38:50.608Z",
+            "modified": "2023-05-26T22:38:50.608Z",
             "headers": [],
             "params": [],
             "body": {
@@ -435,15 +431,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "55258ee2-65f8-4242-ba95-98a4083bd3da",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "89eb236d-55a1-4bec-a9c0-c7dec0574562",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Update Package",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 95000,
-            "created": "2023-05-23T13:39:56.685Z",
-            "modified": "2023-05-23T13:39:56.685Z",
+            "created": "2023-05-26T22:38:50.609Z",
+            "modified": "2023-05-26T22:38:50.609Z",
             "headers": [],
             "params": [],
             "body": {
@@ -467,15 +463,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "08aea361-8f66-41cf-a45b-4914c541381d",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "df61f9ec-836a-4c56-afcd-fc444031a832",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get One Package",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 105000,
-            "created": "2023-05-23T13:42:07.395Z",
-            "modified": "2023-05-23T13:42:24.365Z",
+            "created": "2023-05-26T22:38:50.610Z",
+            "modified": "2023-05-26T22:38:50.610Z",
             "headers": [],
             "params": [],
             "body": {
@@ -499,15 +495,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "8decf5fd-79a3-4c38-ad8b-aa2dbedbdfb3",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "985fbacb-22df-4ea9-b5ab-faa5219d775b",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Add To Package",
             "url": "https://cortex.foi.hr/pop/api/v1/paketi.php",
             "method": "POST",
             "sortNum": 115000,
-            "created": "2023-05-23T13:42:45.164Z",
-            "modified": "2023-05-23T13:42:45.164Z",
+            "created": "2023-05-26T22:38:50.611Z",
+            "modified": "2023-05-26T22:38:50.611Z",
             "headers": [],
             "params": [],
             "body": {
@@ -531,15 +527,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "71b4b652-605e-4443-aff8-a8dc74e56193",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "ea451924-d334-4d54-8fb5-3661de260dae",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get Wallet Balance Client",
             "url": "https://cortex.foi.hr/pop/api/v1/novcanik.php",
             "method": "POST",
             "sortNum": 125000,
-            "created": "2023-05-23T13:43:37.419Z",
-            "modified": "2023-05-23T13:45:05.576Z",
+            "created": "2023-05-26T22:38:50.612Z",
+            "modified": "2023-06-03T22:28:46.961Z",
             "headers": [],
             "params": [],
             "body": {
@@ -548,11 +544,11 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "TbKLT/N5YjADCBwTzDjA+W6B4AxHmOpbneNtDuGvOI6StQBsFbR6zCKoS9rk4e/zxPu5U0uLsx1Gd5m11DtJteo6aXzEe64m96d8VwmC92xPglVyJyU4FZw0L5Uag89nPRwWN2h/ITU9Ay3ETy57yB8Nx3K31HxVS1LKwFIY4dM="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "zstapic"
                     },
                     {
                         "name": "GETCLIENT",
@@ -563,15 +559,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "8ea4091f-b7c6-4cab-98e1-422d3a89b579",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "fd2f063a-71d1-4ff7-8003-71aced41af2d",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get Wallet Balance Store",
             "url": "https://cortex.foi.hr/pop/api/v1/novcanik.php",
             "method": "POST",
             "sortNum": 135000,
-            "created": "2023-05-23T13:45:16.808Z",
-            "modified": "2023-05-23T13:45:37.489Z",
+            "created": "2023-05-26T22:38:50.613Z",
+            "modified": "2023-06-03T22:21:06.383Z",
             "headers": [],
             "params": [],
             "body": {
@@ -580,11 +576,11 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "TbKLT/N5YjADCBwTzDjA+W6B4AxHmOpbneNtDuGvOI6StQBsFbR6zCKoS9rk4e/zxPu5U0uLsx1Gd5m11DtJteo6aXzEe64m96d8VwmC92xPglVyJyU4FZw0L5Uag89nPRwWN2h/ITU9Ay3ETy57yB8Nx3K31HxVS1LKwFIY4dM="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "zstapic"
                     },
                     {
                         "name": "GETSTORE",
@@ -595,15 +591,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "368ad62f-e7d7-4299-a387-26a37bc7e31e",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "2749de6a-95ae-4f0c-bb53-f3b446d204fd",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get All Invoices",
             "url": "https://cortex.foi.hr/pop/api/v1/racuni.php",
             "method": "POST",
             "sortNum": 145000,
-            "created": "2023-05-23T13:45:40.766Z",
-            "modified": "2023-05-23T13:46:03.115Z",
+            "created": "2023-05-26T22:38:50.614Z",
+            "modified": "2023-05-26T22:38:50.614Z",
             "headers": [],
             "params": [],
             "body": {
@@ -627,15 +623,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "6847ae57-9ba9-4139-99c8-b70b73c26a5e",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "13b00b07-3177-4f73-8ad4-630ab61667ac",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get One Invoice",
             "url": "https://cortex.foi.hr/pop/api/v1/racuni.php",
             "method": "POST",
             "sortNum": 155000,
-            "created": "2023-05-23T13:46:10.828Z",
-            "modified": "2023-05-23T13:46:39.800Z",
+            "created": "2023-05-26T22:38:50.615Z",
+            "modified": "2023-05-26T22:38:50.615Z",
             "headers": [],
             "params": [],
             "body": {
@@ -663,15 +659,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "59597450-582b-484d-b296-787823a48fda",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "d8fce14b-eef7-46d7-914a-0b343003eeb5",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Generate Invoice",
             "url": "https://cortex.foi.hr/pop/api/v1/racuni.php",
             "method": "POST",
             "sortNum": 165000,
-            "created": "2023-05-23T13:46:45.794Z",
-            "modified": "2023-05-23T13:46:45.794Z",
+            "created": "2023-05-26T22:38:50.616Z",
+            "modified": "2023-06-07T10:26:07.974Z",
             "headers": [],
             "params": [],
             "body": {
@@ -680,34 +676,50 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "8lO0UPW8lHnMm27dGhrbVZR3M5abfqmqEuKRIv68ul42UiLChmevFEiMX+cMYdiFowECkNMkiJ9876v3QU3gUwE/OLn1k67gRH+31iH0gOWzhGXob1qUOPGsJ3Qk49UvwEeCv9OWmnocGkq5hpV/XRS6AuG9S3bMOprOSukg4CE="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "mmatijevi_test"
                     },
                     {
-                        "name": "Readone",
+                        "name": "GENERATESALE",
                         "value": "True"
                     },
                     {
-                        "name": "Id_Racuna",
-                        "value": ""
+                        "name": "PopustRacuna",
+                        "value": "50"
+                    },
+                    {
+                        "name": "Itemi[0]",
+                        "value": "662"
+                    },
+                    {
+                        "name": "Itemi[1]",
+                        "value": "663"
+                    },
+                    {
+                        "name": "Kolicine[0]",
+                        "value": "0"
+                    },
+                    {
+                        "name": "Kolicine[1]",
+                        "value": "8"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "56444092-ff8f-4273-8651-f7f2fde6cd15",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "3d0490ff-daef-4609-86c7-dfdc15e4d926",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Finalize Invoice",
             "url": "https://cortex.foi.hr/pop/api/v1/racuni.php",
             "method": "POST",
             "sortNum": 175000,
-            "created": "2023-05-23T13:47:42.712Z",
-            "modified": "2023-05-23T13:47:42.712Z",
+            "created": "2023-05-26T22:38:50.617Z",
+            "modified": "2023-06-07T10:26:16.708Z",
             "headers": [],
             "params": [],
             "body": {
@@ -716,34 +728,34 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "tg6LrF+gqkO9jXcFJKjJxY8PxiYnTh9vrdNye/Xi8DpZz7UEUgP0yRex/tKVzH5P+dy/bHxyBsZVpVwBNxFIjLPvcUFmRMRXsi5HeRF6l7dvaSoKtPYUjrqjlFUVI09op7C26h/DVGdbHDbe7q5YRRw6s1fASVrxxRKSofjXya0="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "dljubas"
                     },
                     {
-                        "name": "Readone",
+                        "name": "CONFIRMSALE",
                         "value": "True"
                     },
                     {
                         "name": "Id_Racuna",
-                        "value": ""
+                        "value": "2047"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "379504f8-884d-411d-92a9-0e317132a924",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "51a50546-7732-48ba-8696-64e2da908a3e",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Delete Invoice",
             "url": "https://cortex.foi.hr/pop/api/v1/racuni.php",
             "method": "POST",
             "sortNum": 185000,
-            "created": "2023-05-23T13:48:34.871Z",
-            "modified": "2023-05-23T13:48:34.871Z",
+            "created": "2023-05-26T22:38:50.618Z",
+            "modified": "2023-05-26T22:38:50.618Z",
             "headers": [],
             "params": [],
             "body": {
@@ -771,15 +783,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "f6e1ddb7-c959-4ea9-928f-ac162ac1df76",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "8b29d7ec-1860-4bad-a8e1-c0a18f8342f0",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Create a Store",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 195000,
-            "created": "2023-05-23T13:48:59.290Z",
-            "modified": "2023-05-23T13:49:09.715Z",
+            "created": "2023-05-26T22:38:50.619Z",
+            "modified": "2023-05-27T00:27:06.997Z",
             "headers": [],
             "params": [],
             "body": {
@@ -788,34 +800,34 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "CcLFdW4PozSTrKxruxAWel1Nq8swlrxYqtzuf86CDHXXTwBsWv/BN2DOVgYDABA/GlPruub0reXq0ESVYO4ZHVCUo4gS5oxetdu8n2ubYB0sBzjxAl5OM4k6It1y+A61tR8EXduTO2CN2fd+WjQvj/JzqSxo+0s87bBHafSw1Ko="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "test_user1"
                     },
                     {
-                        "name": "Readone",
-                        "value": "True"
+                        "name": "CREATESTORE",
+                        "value": "true"
                     },
                     {
-                        "name": "Id_Racuna",
-                        "value": ""
+                        "name": "NazivTrgovine",
+                        "value": "NovaTrgovina"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "2ca36a64-2482-4d65-9344-231c783fbda8",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "c5649f51-0df9-4b8e-ab6d-3261beddf650",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get All Stores",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 205000,
-            "created": "2023-05-23T13:49:29.401Z",
-            "modified": "2023-05-26T13:39:59.519Z",
+            "created": "2023-05-26T22:38:50.620Z",
+            "modified": "2023-05-27T00:22:52.517Z",
             "headers": [],
             "params": [],
             "body": {
@@ -824,11 +836,11 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": "cdUoNg4nBoyjIvzfp74mUVTmnAHH87m0w/x3aDlVXxxekhcxj8dDMmsi8tu2uGpQiDeEuoX1vtLyjZACs7MwsWkgrtDYowzdoHJTD1F1F6cAUd0Dk9xRYDTQaCP9vbz1gwUE+eYdYwPQphS9WDQViGvRWETz8b8KG5BQB3+9RaA="
+                        "value": "GJkqoB8tVxjJChqDFc0jpfqFIxEOpk9kPVVQxSYsXChsHEc8PeLtQIjZghB7JvoI2DLLhrhsfPCAsAzdYyZahvNhH7DTwzn3YONuYhBB3KMjzBgQDn4ZKlKg28Zf1bmHKvwsKnF42jSg1ipqLiwPyenJq/vkiKUN0dd0jz+yCV4="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "test_user1"
                     },
                     {
                         "name": "Readall",
@@ -839,15 +851,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "6bb7e1a4-7c84-46cb-8a9a-414364612964",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "cf65a2c3-2074-4daa-be43-9b09970e9c4e",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Get One Store Id",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 210000,
-            "created": "2023-05-26T13:53:54.636Z",
-            "modified": "2023-05-26T14:02:48.562Z",
+            "created": "2023-05-26T22:38:50.621Z",
+            "modified": "2023-05-26T22:38:50.621Z",
             "headers": [],
             "params": [],
             "body": {
@@ -875,15 +887,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "c8b24feb-e609-45d5-aa98-0288526ae825",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "8daadab4-eebe-4b7d-b598-5a1911a5873d",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Assign a Store",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 215000,
-            "created": "2023-05-23T13:50:04.670Z",
-            "modified": "2023-05-26T13:38:34.357Z",
+            "created": "2023-05-26T22:38:50.622Z",
+            "modified": "2023-05-27T00:55:26.868Z",
             "headers": [],
             "params": [],
             "body": {
@@ -892,11 +904,11 @@ Application APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "cg1ps2jFhnqaPs9spvGCNNisbX9RzjcbjQ2OL4vMq6mvoZnlCih8c6gbBwbP0Pnq/NZ1ZZo+lB4UPEBN5vKJxIC9KKo2cAZ1MCxp88GUtMRe5vnRWuXTDiZ14pT3m8dsaRdobiGUiNIRD/EOIfk1v5pF2oLZ95CK03QMiz9aROo="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "benten"
                     },
                     {
                         "name": "ASSIGNSTORESELF",
@@ -904,22 +916,22 @@ Application APIs:
                     },
                     {
                         "name": "Id_Trgovine",
-                        "value": "1"
+                        "value": "230"
                     }
                 ]
             },
             "tests": []
         },
         {
-            "_id": "f8b21acc-a03c-4fca-ae11-26946a3e6db6",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "4c974c60-98a8-40f6-8f21-5d0922419c1f",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Set Role",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 225000,
-            "created": "2023-05-23T13:50:34.156Z",
-            "modified": "2023-05-23T13:50:34.156Z",
+            "created": "2023-05-26T22:38:50.623Z",
+            "modified": "2023-05-26T22:38:50.623Z",
             "headers": [],
             "params": [],
             "body": {
@@ -943,15 +955,15 @@ Application APIs:
             "tests": []
         },
         {
-            "_id": "342ee45d-df8e-43c1-b989-726108a72758",
-            "colId": "f16e06f1-09af-456e-b833-5926a33d283d",
+            "_id": "5c57576d-485f-4df1-ad6f-2ce9a0eac749",
+            "colId": "b9f8ec93-cb36-45f9-bf7b-f4f5147d56ec",
             "containerId": "",
             "name": "Finalize Invoice Code",
             "url": "https://cortex.foi.hr/pop/api/v1/trgovine.php",
             "method": "POST",
             "sortNum": 235000,
-            "created": "2023-05-23T13:50:56.567Z",
-            "modified": "2023-05-23T13:50:56.567Z",
+            "created": "2023-05-26T22:38:50.624Z",
+            "modified": "2023-05-26T22:38:50.624Z",
             "headers": [],
             "params": [],
             "body": {
