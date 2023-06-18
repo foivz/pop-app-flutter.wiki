@@ -3,12 +3,12 @@ Web-application: [https://cortex.foi.hr/pop/app](https://cortex.foi.hr/pop/app)
 Web-service: [https://cortex.foi.hr/pop/api/v1](https://cortex.foi.hr/pop/api/v1)
 
 Thunder Client configuration for accessing APIs: 
-`thunder-collection_POP.json`
+`thunder-collection_POP.json`: 
 ```
 {
     "client": "Thunder Client",
     "collectionName": "POP",
-    "dateExported": "2023-06-07T18:03:42.409Z",
+    "dateExported": "2023-06-18T18:15:34.427Z",
     "version": "1.1",
     "folders": [],
     "requests": [
@@ -21,7 +21,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 2500,
             "created": "2023-05-26T22:38:50.596Z",
-            "modified": "2023-06-07T10:20:44.766Z",
+            "modified": "2023-06-12T22:47:58.963Z",
             "headers": [
                 {
                     "name": "User-Agent",
@@ -36,7 +36,7 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "KorisnickoIme",
-                        "value": "dljubas"
+                        "value": "zstapic"
                     },
                     {
                         "name": "Lozinka",
@@ -131,7 +131,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 5000,
             "created": "2023-05-26T22:38:50.599Z",
-            "modified": "2023-06-07T09:57:36.382Z",
+            "modified": "2023-06-08T20:12:59.701Z",
             "headers": [],
             "params": [],
             "body": {
@@ -144,7 +144,7 @@ Thunder Client configuration for accessing APIs:
                     },
                     {
                         "name": "Token",
-                        "value": "M2XGZ9ud/c/QUkimMYVrbXnxfcY7cl2rebY7xvunDeib8fiBX2LQiBt3ScwxrVCmOFNFx9YpmvpnpCHMqGj42u2IMkmBX+eiygVFGwFUJm0XRodCRSgAgI3o4lkBCCB/QKPnLqbvwz7roZ0ryu61IkfvMhFzdolk1bUOgbeG0xw="
+                        "value": "6zKY9wolAic7MTPA4IKmeTJ3XX+ht60xev5mkWfw7shjGcHBV4w5TlBXVSl+1mix6oCDFK15Pb9IDARR3zpFMQnyhYfyD4GlL+1oq63k30cRoOZKr+kpppVaPNm1gj6vaYuhebZ5X7ys/jZfzZHTtIEEvf1PpmUlHFK6NvRO5k8="
                     },
                     {
                         "name": "KorisnickoIme",
@@ -339,7 +339,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 65000,
             "created": "2023-05-26T22:38:50.606Z",
-            "modified": "2023-06-07T09:23:29.967Z",
+            "modified": "2023-06-08T20:24:58.391Z",
             "headers": [],
             "params": [],
             "body": {
@@ -348,7 +348,7 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": "8lO0UPW8lHnMm27dGhrbVZR3M5abfqmqEuKRIv68ul42UiLChmevFEiMX+cMYdiFowECkNMkiJ9876v3QU3gUwE/OLn1k67gRH+31iH0gOWzhGXob1qUOPGsJ3Qk49UvwEeCv9OWmnocGkq5hpV/XRS6AuG9S3bMOprOSukg4CE="
+                        "value": "6zKY9wolAic7MTPA4IKmeTJ3XX+ht60xev5mkWfw7shjGcHBV4w5TlBXVSl+1mix6oCDFK15Pb9IDARR3zpFMQnyhYfyD4GlL+1oq63k30cRoOZKr+kpppVaPNm1gj6vaYuhebZ5X7ys/jZfzZHTtIEEvf1PpmUlHFK6NvRO5k8="
                     },
                     {
                         "name": "GET",
@@ -407,7 +407,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 85000,
             "created": "2023-05-26T22:38:50.608Z",
-            "modified": "2023-05-26T22:38:50.608Z",
+            "modified": "2023-06-09T17:52:31.429Z",
             "headers": [],
             "params": [],
             "body": {
@@ -416,15 +416,19 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "Id",
-                        "value": ""
+                        "value": "804"
                     },
                     {
                         "name": "Token",
-                        "value": "FMoxpF8ei3zqEQobmQWNCAKKj8XoxgipQKgGrISSZT7gQlnq7sSeRqAcoxCeEzIsUhvywjUeP3LsT78W7IoRlguNiTo9xRYKyFJmqCdWVwsAoylFqvTuH1A07Oeaj7muXjSELe618ZQx15ik02SZLeq3vd1xHoPU4/sL/wNiMIs="
+                        "value": "mJU959zcd7D5/FCvECfCZBZWGz9VRUWzP9vbdMp4JCPqDhLogXRm1fti04Oqx4w+g9mET+t9gB0s/4xDAabYVEuDUP1aAsfEHnyMzlMr4GDkVCC6XYpaXS3pEjfa4AjenFw1Qd2OfFUajn7hXoiYopnE7FT0x8Jws5/GzQdXx/k="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "mmatijevi_test"
+                    },
+                    {
+                        "name": "DELETE",
+                        "value": "True"
                     }
                 ]
             },
@@ -599,7 +603,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 145000,
             "created": "2023-05-26T22:38:50.614Z",
-            "modified": "2023-05-26T22:38:50.614Z",
+            "modified": "2023-06-07T19:37:03.771Z",
             "headers": [],
             "params": [],
             "body": {
@@ -608,11 +612,11 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": ""
+                        "value": "XNvSm/fFwRoTwx5QrBC3xNeiQFbi7M/C0D/PXwx/O1dcZD0o8fkflR9g3WA28cN8vmXzaOjOwmz9blHpwLWNUWZwjAmKkXBBF1BrdKeC9jfcmiIO3j4p1oHIKIj/EF4i6tI+kibzSUMZeP/VY+3Au1LbvKNQkqUq9eTw9YOeKD4="
                     },
                     {
                         "name": "KorisnickoIme",
-                        "value": "test_user23"
+                        "value": "dljubas"
                     },
                     {
                         "name": "Readall",
@@ -667,7 +671,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 165000,
             "created": "2023-05-26T22:38:50.616Z",
-            "modified": "2023-06-07T10:26:07.974Z",
+            "modified": "2023-06-11T17:37:45.751Z",
             "headers": [],
             "params": [],
             "body": {
@@ -676,7 +680,7 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": "8lO0UPW8lHnMm27dGhrbVZR3M5abfqmqEuKRIv68ul42UiLChmevFEiMX+cMYdiFowECkNMkiJ9876v3QU3gUwE/OLn1k67gRH+31iH0gOWzhGXob1qUOPGsJ3Qk49UvwEeCv9OWmnocGkq5hpV/XRS6AuG9S3bMOprOSukg4CE="
+                        "value": "yaHqwz9u+Ja5iafljCnImei9Jx2ZragM0+Exr/cPj2qk7nGNHaC91igxtf5DhCX3MaU566gPYsrnHRFDUkecPb+LErZNJV//GeaY4cktDeGkk35tI93f+QuXfiyR4GAz2T1edVLO54E/9slpdAXw15MDE3PRg4OxpQazySsySbk="
                     },
                     {
                         "name": "KorisnickoIme",
@@ -692,19 +696,27 @@ Thunder Client configuration for accessing APIs:
                     },
                     {
                         "name": "Itemi[0]",
-                        "value": "662"
+                        "value": "859"
                     },
                     {
                         "name": "Itemi[1]",
-                        "value": "663"
+                        "value": "858"
                     },
                     {
                         "name": "Kolicine[0]",
-                        "value": "0"
+                        "value": "3"
                     },
                     {
                         "name": "Kolicine[1]",
                         "value": "8"
+                    },
+                    {
+                        "name": "Itemi[2]",
+                        "value": "883"
+                    },
+                    {
+                        "name": "Kolicine[2]",
+                        "value": "2"
                     }
                 ]
             },
@@ -719,7 +731,7 @@ Thunder Client configuration for accessing APIs:
             "method": "POST",
             "sortNum": 175000,
             "created": "2023-05-26T22:38:50.617Z",
-            "modified": "2023-06-07T10:26:16.708Z",
+            "modified": "2023-06-11T17:50:21.186Z",
             "headers": [],
             "params": [],
             "body": {
@@ -728,7 +740,7 @@ Thunder Client configuration for accessing APIs:
                 "form": [
                     {
                         "name": "Token",
-                        "value": "tg6LrF+gqkO9jXcFJKjJxY8PxiYnTh9vrdNye/Xi8DpZz7UEUgP0yRex/tKVzH5P+dy/bHxyBsZVpVwBNxFIjLPvcUFmRMRXsi5HeRF6l7dvaSoKtPYUjrqjlFUVI09op7C26h/DVGdbHDbe7q5YRRw6s1fASVrxxRKSofjXya0="
+                        "value": "K4PyzGiQElUjFpcl42jcWVFAiPAEhzQLTc5AXkZ4qsFZ9rdAJpc27sZnDmXAJhiBK9qcmUUqg1Jy1L0mwuf+oZUd9MgFErnXTnbfG79F+VfAPyDeRetttBofD01SXxn8/x+1lS3jcDjEad8pegLUj/UHQAbpFyRcgMtB9F0lVGs="
                     },
                     {
                         "name": "KorisnickoIme",
@@ -740,7 +752,7 @@ Thunder Client configuration for accessing APIs:
                     },
                     {
                         "name": "Id_Racuna",
-                        "value": "2047"
+                        "value": "2096"
                     }
                 ]
             },
